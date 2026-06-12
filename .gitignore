@@ -1,0 +1,36 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Tooling / editor / OS ─────────────────────────────────────────────────────
+.claude/
+*.zip
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Local dry-run leftovers (NOT the real artifacts) ──────────────────────────
+/outputs/
+
+# ── Generated synthetic corpus (regenerate with data/generate_synthetic.py) ───
+data/raw/
+
+# NOTE: the following ARE intentionally tracked and must NOT be ignored:
+#   train/output/adapter/      (real LoRA adapter weights)
+#   train/output/loss_log.jsonl
+#   eval/results/*.json        (real eval results)
+#   report/*.png               (charts generated from real results)
+#   data/train.jsonl, data/val.jsonl, data/test_adversarial.jsonl
